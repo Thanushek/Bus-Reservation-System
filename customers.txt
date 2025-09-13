@@ -1,0 +1,9 @@
+1,thanu,0762823837,ggdgdg@gmail.com,jaffna,22
+2,Thanushek,0762823837,Thanu@gmail.com,Jaffna,22
+3,Abi,0762823837,Abi@gmail.com,Jaffna,22
+4,Thanu,0762823837,Thanu@gmial.com,jaffna,23
+6,abi,0762823837,abi@gmail.com,jaffna,23
+7,Thanu,0732823837,thany@gmail.com,jaffna,25
+8,Abi,2546425,thss@hmail,colombo,29
+9,Saru,04589324,rhaag@gmail.com,kandy,31
+10,Arruki,0456123987,fgssg@gnail,chava,21

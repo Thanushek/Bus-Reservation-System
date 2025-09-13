@@ -1,0 +1,7 @@
+B1,10,jaffna,colombo,08:00 AM,150.0
+B2,20,chavakacheri,colombo,09:00 AM,2000.0
+b4,13,jaffna,colombo,08:00 AM,2000.0
+B5,20,Jaffna,Colombo,09:00 AM,2500.0
+B6,25,Jaffna,Kandy,08:00 AM,2000.0
+B7,20,Jaffna,Colombo,08:00 AM,2500.0
+B9,20,Jaffna,Colombo,08:00 AM,5000.0
